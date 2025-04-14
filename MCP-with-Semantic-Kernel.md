@@ -40,3 +40,7 @@ var tool = client.ToKernelFunction("getTrendingAI");
 var result = await kernel.RunAsync(tool);
 Console.WriteLine("AI Prediction based on trends: " + result.GetValue<string>());
 ```
+
+## List of extensions method to map MCP server functions with SK plugins and vice versa
+
+- https://github.com/joslat/mcpserver-semantickernel-client-demo/blob/main/mcpserver-semantickernel-client/sk-aspire-mcp/skmcp.cs
