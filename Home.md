@@ -9,6 +9,8 @@
 - https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf
 - https://spring.io/blog/2025/01/21/spring-ai-agentic-patterns
 - https://blog.cgillum.tech/building-serverless-ai-agents-using-durable-functions-on-azure-e1272882082c
+- Open Deep Research: https://langchain-ai.github.io/langgraph/tutorials/workflows/
+  - https://github.com/langchain-ai/open_deep_research
 - https://www.diagrid.io/blog/building-effective-dapr-agents
 - 
 
