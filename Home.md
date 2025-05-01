@@ -4,6 +4,14 @@
 - https://spring.io/blog/2025/04/14/spring-ai-prompt-engineering-patterns
 - https://learn.microsoft.com/en-us/dotnet/ai/conceptual/prompt-engineering-dotnet
 
+## Agents
+- https://www.anthropic.com/research/building-effective-agents
+- https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf
+- https://spring.io/blog/2025/01/21/spring-ai-agentic-patterns
+- https://blog.cgillum.tech/building-serverless-ai-agents-using-durable-functions-on-azure-e1272882082c
+- https://www.diagrid.io/blog/building-effective-dapr-agents
+- 
+
 ## Embedding, Semantic Searching, Functions, etc., building blocks
 
 https://github.com/massimobonanni/AIExtensionsDemo
