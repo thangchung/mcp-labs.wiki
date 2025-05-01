@@ -1,6 +1,10 @@
 # Home
 
-## Embedding, Semantic Searching, Functions, ect... building blocks
+## Prompting 
+- https://spring.io/blog/2025/04/14/spring-ai-prompt-engineering-patterns
+- https://learn.microsoft.com/en-us/dotnet/ai/conceptual/prompt-engineering-dotnet
+
+## Embedding, Semantic Searching, Functions, etc., building blocks
 
 https://github.com/massimobonanni/AIExtensionsDemo
 
