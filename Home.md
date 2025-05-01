@@ -14,6 +14,10 @@
 - https://www.diagrid.io/blog/building-effective-dapr-agents
 - 
 
+![image](https://github.com/user-attachments/assets/571db716-e18e-40de-ac1d-c870a6a41571)
+
+Ref: https://arxiv.org/pdf/2501.12326
+
 ## Embedding, Semantic Searching, Functions, etc., building blocks
 
 https://github.com/massimobonanni/AIExtensionsDemo
