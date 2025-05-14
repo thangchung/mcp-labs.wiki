@@ -1,5 +1,8 @@
 # Home
 
+# AI and other rules
+- https://www.ssw.com.au/rules/ <3
+
 ## Prompting 
 - https://spring.io/blog/2025/04/14/spring-ai-prompt-engineering-patterns
 - https://learn.microsoft.com/en-us/dotnet/ai/conceptual/prompt-engineering-dotnet
