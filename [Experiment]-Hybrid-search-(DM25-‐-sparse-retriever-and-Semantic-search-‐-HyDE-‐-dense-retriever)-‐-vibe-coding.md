@@ -1,0 +1,151 @@
+# Context
+
+I walked through the repo this morning at https://github.com/georg-jung/HyDE-with-Phi3-talk, and found out the slides in German at https://github.com/georg-jung/HyDE-with-Phi3-talk/blob/master/slides.pdf, then I couldn't read them. And I think whether I can use Google AI Studio (Gemini 2.5 Flash Preview 04-17) to help me on translate it to English so that I can learn.
+
+I prompt it like "Convert the German content of PDF at https://github.com/georg-jung/HyDE-with-Phi3-talk/blob/master/slides.pdf to markdown format, then translate it to English. If you cannot translate it, then just keep the original context (mean German)."
+
+Then the output is cool:
+
+```markdown
+I've accessed the PDF and converted its content to Markdown, translating the German parts to English. If there were any words I couldn't translate, I would have kept them in their original German, but in this case, all German phrases were translatable.
+
+Here is the converted and translated content:
+
+---
+
+# HyDE with Phi-3 Talk
+
+A talk by Georg Jung
+March 2024
+https://georg-jung.de
+CC BY-SA 4.0
+
+---
+
+## About Me
+
+*   Georg Jung
+*   AI Enthusiast & Freelancer
+*   Programmer since 2004
+*   Former Software Engineering Lecturer
+*   Currently: Bachelor in Applied Computer Science
+*   Own podcast on the topic of AI and software development
+
+---
+
+## Agenda
+
+*   What is HyDE?
+*   How does HyDE work?
+*   HyDE and Retrieval-Augmented Generation (RAG)
+*   HyDE and Phi-3
+*   Demo
+*   Conclusion and Outlook
+
+---
+
+## What is HyDE?
+
+### HyDE stands for "Hypothetical Document Embedding"
+
+*   An approach introduced by Google in May 2023.
+*   Goal: Improve the quality of searching for relevant documents.
+*   How? By using Large Language Models (LLMs) to generate hypothetical answers.
+
+---
+
+## Classic Search vs. HyDE
+
+*   Classic Search: Keywords or short phrases -> direct matching with documents.
+    *   Problems: Synonyms, complex queries, different phrasings.
+
+*   HyDE: Uses LLMs to generate a preliminary (hypothetical) answer to a user query.
+    *   This hypothetical answer is then used as an anchor point for the search.
+
+---
+
+## How does HyDE work?
+
+HyDE uses a three-step process:
+
+1.  **Step 1: Generate Hypothetical Answer**
+    *   A User Query is fed into an LLM.
+    *   The LLM generates a Hypothetical Answer based on the query.
+
+2.  **Step 2: Embedding of the Hypothetical Answer**
+    *   The Hypothetical Answer is processed by an Embedding Model.
+    *   This creates an Embedding of the Hypothetical Answer (a vector representation).
+
+3.  **Step 3: Search for Similar Documents**
+    *   The embedding of the hypothetical answer is used to search a Vector Database.
+    *   The database returns Similar Documents that are semantically close to the hypothetical answer.
+
+---
+
+## HyDE and RAG
+
+*   HyDE and Retrieval-Augmented Generation (RAG) complement each other perfectly.
+*   RAG: Improves LLM responses by retrieving relevant information from a knowledge base.
+*   HyDE: Can improve the retrieval part of RAG by providing more precise embeddings for the search.
+
+---
+
+## HyDE and Phi-3
+
+*   Microsoft's Phi-3: A family of smaller, but powerful LLMs.
+
+*   Why Phi-3 for HyDE?
+    *   Costs (API costs)
+    *   Speed
+    *   Resource-efficient (Locally executable)
+    *   Performance (despite small size)
+
+---
+
+## Demo
+
+The code is available on GitHub:
+https://github.com/georg-jung/HyDE-with-Phi3-talk-demo
+
+---
+
+## Conclusion and Outlook
+
+*   HyDE is a promising approach to improve document search.
+*   Ideal for RAG systems to provide more precise context information.
+*   Small LLMs like Phi-3 are well-suited for HyDE and save costs/resources.
+*   Possible further development: Combination of HyDE with different retrieval methods.
+*   Focus on the quality of the generated hypothetical answers.
+
+---
+
+## Thank you very much!
+
+Questions?
+
+Georg Jung
+kontakt@georg-jung.de
+
+---
+
+```
+
+## Implement it in HyDE search C#/.NET
+TODO
+
+## Convert it to use `Microsoft.Extensions.AI` (Semantic Kernel)
+TODO
+
+## Keep the same code and libraries used, then review, refactor, and convert code to Hybrid Search (ElasticSearch - BM25, Semantic Search - HyDe)
+
+![image](https://github.com/user-attachments/assets/c061aea0-e8db-49e8-bd27-b55de992d489)
+Reference the hybrid search above.
+
+TODO
+
+## References
+- https://www.trieve.ai/blog/firecrawl-and-trieve
+- HyDE: https://arxiv.org/abs/2212.10496
+- https://github.com/georg-jung/HyDE-with-Phi3-talk
+- https://medium.com/etoai/hybrid-search-combining-bm25-and-semantic-search-for-better-results-with-lan-1358038fe7e6
+ 
