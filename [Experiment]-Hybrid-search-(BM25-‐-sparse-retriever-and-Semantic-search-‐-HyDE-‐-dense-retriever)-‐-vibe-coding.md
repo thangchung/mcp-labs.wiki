@@ -139,6 +139,7 @@ TODO
 ## Keep the same code and libraries used, then review, refactor, and convert code to Hybrid Search (ElasticSearch - BM25, Semantic Search - HyDe)
 
 ![image](https://github.com/user-attachments/assets/c061aea0-e8db-49e8-bd27-b55de992d489)
+
 Reference the hybrid search above.
 
 TODO
@@ -146,6 +147,8 @@ TODO
 ## References
 - https://www.trieve.ai/blog/firecrawl-and-trieve
 - HyDE: https://arxiv.org/abs/2212.10496
+  - https://github.com/NirDiamant/RAG_Techniques/blob/main/all_rag_techniques/HyDe_Hypothetical_Document_Embedding.ipynb
+  - https://medium.com/@danushidk507/rag-series-v-hypothetical-document-embeddings-hyde-e974d35ed688
 - https://github.com/georg-jung/HyDE-with-Phi3-talk
 - https://medium.com/etoai/hybrid-search-combining-bm25-and-semantic-search-for-better-results-with-lan-1358038fe7e6
  
