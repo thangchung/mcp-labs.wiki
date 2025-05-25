@@ -143,7 +143,10 @@ Implement HyDE search C#/.NET 9
 Add a devcontainer with docker-in-docker:2 feature for .NET environment
 ```
 
-Ref: https://github.com/thangchung/sk-hybrid-search/commit/4945f5bdcc79ada5ff4d7ca2499dd494d5115d6a
+Ref:
+ 
+- https://github.com/thangchung/sk-hybrid-search/commit/4945f5bdcc79ada5ff4d7ca2499dd494d5115d6a
+- https://github.com/thangchung/sk-hybrid-search/tree/4945f5bdcc79ada5ff4d7ca2499dd494d5115d6a
 
 ## Convert it to use `Microsoft.Extensions.AI` (Semantic Kernel)
 TODO
