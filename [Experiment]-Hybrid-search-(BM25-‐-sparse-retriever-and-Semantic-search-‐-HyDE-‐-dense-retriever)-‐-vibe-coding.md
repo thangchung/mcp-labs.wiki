@@ -185,6 +185,90 @@ Add .NET Aspire Host and components, make sure that you build, run, and make sur
 
 => not working well, still use .NET Aspire 8 => I will do it manually.
 
+## C4 model
+
+```
+Show me the structure of the project in the C4 component model in Mermaid format
+```
+
+```mermaid
+graph TB
+    %% External Systems
+    User[👤 User<br/>Web Client]
+    OpenAI[🤖 OpenAI API<br/>External System]
+    
+    %% Web API Container
+    subgraph WebAPI [HyDE Search Web API Container]
+        %% API Layer
+        Controller[🌐 Web API Controllers<br/>Component]
+        Swagger[📚 Swagger/OpenAPI<br/>Component]
+        
+        %% Core Business Logic
+        HydeService[🔍 HyDE Search Service<br/>Component<br/>---<br/>Main orchestration service<br/>Combines traditional & HyDE search]
+        
+        %% Supporting Services
+        EmbeddingService[🧠 Embedding Service<br/>Component<br/>---<br/>Text to vector embeddings<br/>OpenAI API integration]
+        
+        HypoDocGen[📝 Hypothetical Document Generator<br/>Component<br/>---<br/>Generates hypothetical docs<br/>Uses LLM completion API]
+        
+        VectorSim[📊 Vector Similarity Service<br/>Component<br/>---<br/>High-performance calculations<br/>Cosine similarity, dot product]
+        
+        DocStore[💾 Document Store<br/>Component<br/>---<br/>In-memory document storage<br/>CRUD operations]
+        
+        %% Mock Services (Alternative implementations)
+        MockEmbed[🎭 Mock Embedding Service<br/>Component<br/>---<br/>Testing without API keys<br/>Deterministic embeddings]
+        
+        MockHypo[🎭 Mock Hypothetical Generator<br/>Component<br/>---<br/>Testing without API keys<br/>Simple text generation]
+    end
+    
+    %% Data Models
+    subgraph Models [Domain Models]
+        Document[📄 Document<br/>Data Model<br/>---<br/>Id, Title, Content<br/>Embedding, Metadata]
+        
+        SearchResult[🎯 Search Result<br/>Data Model<br/>---<br/>Document, Similarities<br/>Hypothetical Document]
+        
+        Config[⚙️ Configuration<br/>Data Model<br/>---<br/>OpenAI settings<br/>HyDE parameters]
+    end
+    
+    %% External System Relationships
+    User -->|HTTP Requests| Controller
+    Controller -->|API Docs| Swagger
+    EmbeddingService -->|Embedding API| OpenAI
+    HypoDocGen -->|Completion API| OpenAI
+    
+    %% Internal Component Relationships
+    Controller -->|Orchestrates Search| HydeService
+    Controller -->|Document Management| DocStore
+    
+    HydeService -->|Generate Embeddings| EmbeddingService
+    HydeService -->|Generate Hypothetical Docs| HypoDocGen
+    HydeService -->|Calculate Similarities| VectorSim
+    HydeService -->|Store/Retrieve Docs| DocStore
+    
+    %% Alternative Mock Implementation (dotted lines)
+    HydeService -.->|Alternative Implementation| MockEmbed
+    HydeService -.->|Alternative Implementation| MockHypo
+    
+    %% Data Model Usage
+    HydeService -->|Uses| Document
+    HydeService -->|Returns| SearchResult
+    EmbeddingService -->|Configured by| Config
+    HypoDocGen -->|Configured by| Config
+    
+    %% Styling
+    classDef externalSystem fill:#ff6b6b,stroke:#333,stroke-width:2px,color:#fff
+    classDef webComponent fill:#4ecdc4,stroke:#333,stroke-width:2px,color:#fff
+    classDef businessComponent fill:#45b7d1,stroke:#333,stroke-width:2px,color:#fff
+    classDef dataComponent fill:#96ceb4,stroke:#333,stroke-width:2px,color:#fff
+    classDef mockComponent fill:#ffeaa7,stroke:#333,stroke-width:2px,color:#333
+    
+    class User,OpenAI externalSystem
+    class Controller,Swagger webComponent
+    class HydeService,EmbeddingService,HypoDocGen,VectorSim,DocStore businessComponent
+    class Document,SearchResult,Config dataComponent
+    class MockEmbed,MockHypo mockComponent
+```
+
 ## Convert it to use `Microsoft.Extensions.AI` (Semantic Kernel)
 TODO
 
