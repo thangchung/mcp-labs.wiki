@@ -170,6 +170,14 @@ Ref:
 - https://github.com/thangchung/sk-hybrid-search/commit/4db84c57f53fe4eda3adee8a87c54e97f840257a
 - https://github.com/thangchung/sk-hybrid-search/tree/4db84c57f53fe4eda3adee8a87c54e97f840257a
 
+## Add .NET Aspire Host and components
+
+```
+Add .NET Aspire Host and components, make sure that you build, run, and make sure it works correctly.
+```
+
+=> not working well, still use .NET Aspire 8 => I will do it manually.
+
 ## Convert it to use `Microsoft.Extensions.AI` (Semantic Kernel)
 TODO
 
