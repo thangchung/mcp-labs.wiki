@@ -148,6 +148,28 @@ Ref:
 - https://github.com/thangchung/sk-hybrid-search/commit/4945f5bdcc79ada5ff4d7ca2499dd494d5115d6a
 - https://github.com/thangchung/sk-hybrid-search/tree/4945f5bdcc79ada5ff4d7ca2499dd494d5115d6a
 
+Test:
+
+```powershell
+Invoke-RestMethod -Uri "http://localhost:5000/api/search/quick?query=machine%20learning" -Method GET
+```
+
+```powershell
+$body = @{ query = "machine learning"; maxResults = 3 } | ConvertTo-Json; Invoke-RestMethod -Uri "http://localhost:5000/api/search" -Method POST -Body $body -ContentType "application/json"
+```
+
+
+## Convert to Web project
+
+```
+Convert this project to a web `Microsoft.NET.Sdk.Web` target and minimal API style, make sure you build, run, and test it to work well.
+```
+
+Ref: 
+
+- https://github.com/thangchung/sk-hybrid-search/commit/4db84c57f53fe4eda3adee8a87c54e97f840257a
+- https://github.com/thangchung/sk-hybrid-search/tree/4db84c57f53fe4eda3adee8a87c54e97f840257a
+
 ## Convert it to use `Microsoft.Extensions.AI` (Semantic Kernel)
 TODO
 
