@@ -192,7 +192,7 @@ Show me the structure of the project in the C4 component model in Mermaid format
 ```
 
 ```
-show me structure of the project in the C4 component model in mermaid format
+draw the workflow of HyDE search API in the mermaid format
 ```
 
 Ref: https://github.com/thangchung/sk-hybrid-search/tree/main/docs
