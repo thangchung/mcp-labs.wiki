@@ -4,10 +4,8 @@ I walked through the repo this morning at https://github.com/georg-jung/HyDE-wit
 
 I prompt it like "Convert the German content of PDF at https://github.com/georg-jung/HyDE-with-Phi3-talk/blob/master/slides.pdf to markdown format, then translate it to English. If you cannot translate it, then just keep the original context (mean German)."
 
-Then the output is cool:
-
 <details>
-  <summary>Click to expand</summary>
+  <summary>Then the output is cool >> Click to expand</summary>
 
 ```markdown
 I've accessed the PDF and converted its content to Markdown, translating the German parts to English. If there were any words I couldn't translate, I would have kept them in their original German, but in this case, all German phrases were translatable.
