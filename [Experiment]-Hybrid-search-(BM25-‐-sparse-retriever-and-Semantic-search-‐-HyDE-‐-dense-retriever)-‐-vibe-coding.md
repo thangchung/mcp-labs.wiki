@@ -130,8 +130,12 @@ kontakt@georg-jung.de
 
 ```
 
+## Prerequisites
+
+- `VSCode Insider` with `Agent mode` and `devcontainer extensions` installed
+- LLM model: `Claude Sonnet 4`
+
 ## Implement it in HyDE search C#/.NET
-TODO
 
 prompt:
 
