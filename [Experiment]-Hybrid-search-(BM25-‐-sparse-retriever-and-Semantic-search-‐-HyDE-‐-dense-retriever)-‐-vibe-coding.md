@@ -191,6 +191,10 @@ Add .NET Aspire Host and components, make sure that you build, run, and make sur
 Show me the structure of the project in the C4 component model in Mermaid format
 ```
 
+```
+show me structure of the project in the C4 component model in mermaid format
+```
+
 Ref: https://github.com/thangchung/sk-hybrid-search/tree/main/docs
 
 ## Convert it to use `Microsoft.Extensions.AI` (Semantic Kernel)
