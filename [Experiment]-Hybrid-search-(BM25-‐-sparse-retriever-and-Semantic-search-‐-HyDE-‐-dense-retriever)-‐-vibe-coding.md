@@ -6,6 +6,9 @@ I prompt it like "Convert the German content of PDF at https://github.com/georg-
 
 Then the output is cool:
 
+<details>
+  <summary>Click to expand</summary>
+
 ```markdown
 I've accessed the PDF and converted its content to Markdown, translating the German parts to English. If there were any words I couldn't translate, I would have kept them in their original German, but in this case, all German phrases were translatable.
 
@@ -129,6 +132,8 @@ kontakt@georg-jung.de
 ---
 
 ```
+
+</details>
 
 ## Prerequisites
 
