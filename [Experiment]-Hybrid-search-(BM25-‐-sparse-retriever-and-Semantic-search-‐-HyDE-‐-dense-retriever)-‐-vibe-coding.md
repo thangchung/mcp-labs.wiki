@@ -195,6 +195,10 @@ Show me the structure of the project in the C4 component model in Mermaid format
 draw the workflow of HyDE search API in the mermaid format
 ```
 
+```
+draw the workflow of Hybrid search API in the mermaid format (in each component please reference .cs class on the box)
+```
+
 Ref: https://github.com/thangchung/sk-hybrid-search/tree/main/docs
 
 ## Convert it to use `Microsoft.Extensions.AI` (Semantic Kernel)
@@ -271,13 +275,20 @@ Ref:
 - https://github.com/thangchung/sk-hybrid-search/commit/0b97afa4ee43778932e26356278eeaf4eca0e6a5
 - https://github.com/thangchung/sk-hybrid-search/tree/0b97afa4ee43778932e26356278eeaf4eca0e6a5
 
-## Keep the same code and libraries used, then review, refactor, and convert code to Hybrid Search (ElasticSearch - BM25, Semantic Search - HyDe)
+## Add more BM25 provider for ElasticSearch
+
+```
+Currently,  we have an in-memory component - BM25, review and add one more provider for ElasticSearch, make it a configurable option like OpenAI and Ollama in this codebase. Finally, you modify .NET Aspire to add that ElasticSearch component as well. Notice that you make sure you use the simplest implementation possible. If you cannot convert it, please let me know, don't try to make it non-working version.
+```
+
+Ref:
+
+- https://github.com/thangchung/sk-hybrid-search/commit/de07ec184a1a327a3fb1b85862b84fff503a380b
+- https://github.com/thangchung/sk-hybrid-search/tree/de07ec184a1a327a3fb1b85862b84fff503a380b
 
 ![image](https://github.com/user-attachments/assets/c061aea0-e8db-49e8-bd27-b55de992d489)
 
 Reference the hybrid search above.
-
-TODO
 
 ## References
 - https://www.trieve.ai/blog/firecrawl-and-trieve
