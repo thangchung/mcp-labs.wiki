@@ -198,6 +198,22 @@ draw the workflow of HyDE search API in the mermaid format
 Ref: https://github.com/thangchung/sk-hybrid-search/tree/main/docs
 
 ## Convert it to use `Microsoft.Extensions.AI` (Semantic Kernel)
+
+```
+Convert HyDE search to use Semantic Kernel and use Ollama as an additional AI model provider. Make sure you build and run it as the current working version. If cannot convert it, please let me know, don't try to make it non-working version.
+```
+
+=> didn't work well
+
+```
+Convert HyDE search to use `Semantic Kernel` and use Ollama as an additional AI model provider. Make sure you build and run it as the current working version. Don't use other libraries instead of `Semantic Kernel`. Keep the implementation simple as possible. If you cannot convert it, please let me know, don't try to make it non-working version.
+```
+
+Ref:
+
+- https://github.com/thangchung/sk-hybrid-search/commit/ca5e501404c95a726e3a3416407e6bd7c2b93f3f
+- https://github.com/thangchung/sk-hybrid-search/tree/ca5e501404c95a726e3a3416407e6bd7c2b93f3f
+
 TODO
 
 ## Keep the same code and libraries used, then review, refactor, and convert code to Hybrid Search (ElasticSearch - BM25, Semantic Search - HyDe)
