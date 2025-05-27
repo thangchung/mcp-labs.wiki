@@ -224,52 +224,6 @@ Ref:
 Now let's review, plan, design and implement (convert if possible) the hybrid search version (In-memory component - BM25 as not implemented yet, Semantic Search - HyDe as current implementation that works well). Notice that you should keep the same code and libraries used as simple as possible. If you cannot convert it, please let me know, don't try to make it non-working version.
 ```
 
-
-```
-Great! I can see that the hybrid search system initialized successfully:
-
-✅ Successful indexing: Both BM25 and HyDE components indexed 5 documents
-✅ BM25 working: BM25 indexed successfully with average document length of 27.8
-✅ Initialization complete: "🌐 Hybrid Search API is ready! (BM25 + HyDE)"
-```
-
-```
-🎉 Implementation Complete!
-I have successfully transformed your existing HyDE search system into a full hybrid search solution that combines BM25 keyword search with HyDE semantic search. Here's what was accomplished:
-
-✅ Core Implementation
-
-- BM25Service: Complete TF-IDF keyword search with configurable parameters
-- HybridSearchService: Intelligent combination of BM25 + HyDE with score normalization
-- Enhanced Configuration: Flexible weight management and component control
-- Updated API: New hybrid endpoints with detailed metrics
-
-✅ Verified Working
-From the console output, we confirmed:
-
-- Both BM25 and HyDE successfully indexed 5 documents
-- Hybrid search service initialized properly
-- API is running with Swagger documentation
-- Clean build with no compilation errors
-
-✅ Key Features
-
-- Configurable Weights: Default 30% BM25 + 70% HyDE (adjustable)
-- Score Normalization: MinMax and ZScore strategies for fair combination
-- Comprehensive Metrics: Individual and combined scores for analysis
-- Backward Compatibility: All existing endpoints still work
-- High Performance: Efficient vector operations and memory management
-
-🚀 Ready to Use
-
-- Aspire Dashboard: [https://localhost:17139](vscode-file://vscode-app/c:/Users/thangchung/AppData/Local/Programs/Microsoft%20VS%20Code%20Insiders/resources/app/out/vs/code/electron-sandbox/workbench/workbench.html) (already running)
-- Primary Endpoint: POST /api/search/hybrid
-- Quick Search: GET /api/search/quick?q={query} (now uses hybrid)
-- Documentation: Available at /swagger
-
-The hybrid approach gives you the best of both worlds - BM25 excels at exact keyword matches while HyDE provides semantic understanding. The configurable weights let you optimize for different use cases, and the detailed metrics help you understand how each component contributes to the final results.
-```
-
 Ref:
 
 - https://github.com/thangchung/sk-hybrid-search/commit/0b97afa4ee43778932e26356278eeaf4eca0e6a5
