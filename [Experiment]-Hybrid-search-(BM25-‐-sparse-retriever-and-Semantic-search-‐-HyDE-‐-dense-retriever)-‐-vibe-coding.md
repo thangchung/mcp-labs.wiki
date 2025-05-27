@@ -268,7 +268,8 @@ The hybrid approach gives you the best of both worlds - BM25 excels at exact key
 
 Ref:
 
-- 
+- https://github.com/thangchung/sk-hybrid-search/commit/0b97afa4ee43778932e26356278eeaf4eca0e6a5
+- https://github.com/thangchung/sk-hybrid-search/tree/0b97afa4ee43778932e26356278eeaf4eca0e6a5
 
 ## Keep the same code and libraries used, then review, refactor, and convert code to Hybrid Search (ElasticSearch - BM25, Semantic Search - HyDe)
 
