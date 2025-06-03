@@ -28,3 +28,8 @@ Ref: https://arxiv.org/pdf/2501.12326
 
 https://github.com/massimobonanni/AIExtensionsDemo
 
+## Data engineering
+
+- https://github.com/patchy631/ai-engineering-hub
+- 
+
