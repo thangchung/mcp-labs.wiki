@@ -7,6 +7,7 @@
 - https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2IvYy84ZTE4ZjIyYWQyNzNlNWFmL0VSX0JUYnd5SzV4UHFtNTdmS3pvUHpBQmFIcFZwbWotN2NuRy1rRUVCMU1kc3c&cid=8E18F22AD273E5AF&id=8E18F22AD273E5AF%21sbc4dc11f2b324f9caa6e7b7cace83f30&parId=8E18F22AD273E5AF%21sbf3c60be50c44bb185dbc8dc895bc9ea&o=OneUp
 
 ## Prompting 
+- Dynamic few-shot prompt: https://techcommunity.microsoft.com/blog/fasttrackforazureblog/leveraging-dynamic-few-shot-prompt-with-azure-openai/4225235
 - https://spring.io/blog/2025/04/14/spring-ai-prompt-engineering-patterns
 - https://learn.microsoft.com/en-us/dotnet/ai/conceptual/prompt-engineering-dotnet
 
