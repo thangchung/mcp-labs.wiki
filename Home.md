@@ -19,6 +19,7 @@
 - Open Deep Research: https://langchain-ai.github.io/langgraph/tutorials/workflows/
   - https://github.com/langchain-ai/open_deep_research
 - https://www.diagrid.io/blog/building-effective-dapr-agents
+- https://devblogs.microsoft.com/semantic-kernel/semantic-kernel-multi-agent-orchestration/
 - 
 
 ![image](https://github.com/user-attachments/assets/571db716-e18e-40de-ac1d-c870a6a41571)
