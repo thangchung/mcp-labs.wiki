@@ -1,0 +1,15 @@
+## Articles
+
+- SAP GenAI Hub:
+  - https://community.sap.com/t5/technology-blog-posts-by-sap/building-an-agentic-ai-system-with-sap-generative-ai-hub/ba-p/14078187
+  - https://community.sap.com/t5/technology-blog-posts-by-sap/building-an-agentic-ai-system-with-model-context-protocol-mcp-and-sap-btp/ba-p/14090900
+  - https://community.sap.com/t5/technology-blog-posts-by-sap/building-an-agentic-ai-system-with-agent2agent-a2a-and-mcp-tools-on-sap-btp/ba-p/14093412
+- https://github.com/chongdashu/adk-made-simple => series of YouTube videos need to check it???
+
+## C#/.NET samples
+
+- A2A protocol implementation, check to see which one is best?
+  - https://github.com/azixaka/a2adotnet
+  - https://github.com/neuroglia-io/a2a-net
+- https://github.com/tuannvm/jira-a2a => cool one, at least the idea!!!
+- 
