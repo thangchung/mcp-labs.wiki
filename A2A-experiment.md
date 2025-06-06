@@ -12,5 +12,12 @@
 - A2A protocol implementation, check to see which one is best?
   - https://github.com/azixaka/a2adotnet
   - https://github.com/neuroglia-io/a2a-net
-- https://github.com/tuannvm/jira-a2a => cool one, at least the idea!!!
 - 
+
+## Reference projects
+
+- https://github.com/RubensZimbres/A2A_ADK_MCP => flow: Client Request → A2A Server → Judge Agent → SQL Agent → Mask Agent → Client Response
+- https://github.com/tuannvm/jira-a2a => cool one, at least the idea!!!
+- https://github.com/trung-tlt/weather-agent-ai
+- https://github.com/aircodelabs/grasp <= automation flow with Playwright, looks magic!!!
+- https://github.com/saigontechnology/AgentCrew <= from SaigonTech
