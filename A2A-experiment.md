@@ -5,6 +5,7 @@
   - https://community.sap.com/t5/technology-blog-posts-by-sap/building-an-agentic-ai-system-with-sap-generative-ai-hub/ba-p/14078187
   - https://community.sap.com/t5/technology-blog-posts-by-sap/building-an-agentic-ai-system-with-model-context-protocol-mcp-and-sap-btp/ba-p/14090900
   - https://community.sap.com/t5/technology-blog-posts-by-sap/building-an-agentic-ai-system-with-agent2agent-a2a-and-mcp-tools-on-sap-btp/ba-p/14093412
+- https://dev.to/heetvekariya/devto-ai-agent-with-a2a-and-mcp-4d43 <= Host Agent -> Devto Agent -> Demo MCP Server
 - https://github.com/chongdashu/adk-made-simple => series of YouTube videos need to check it???
 
 ## C#/.NET samples
