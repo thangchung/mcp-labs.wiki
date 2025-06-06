@@ -1,5 +1,6 @@
 ## Articles
 
+- https://github.com/ai-boost/awesome-a2a
 - SAP GenAI Hub:
   - https://community.sap.com/t5/technology-blog-posts-by-sap/building-an-agentic-ai-system-with-sap-generative-ai-hub/ba-p/14078187
   - https://community.sap.com/t5/technology-blog-posts-by-sap/building-an-agentic-ai-system-with-model-context-protocol-mcp-and-sap-btp/ba-p/14090900
