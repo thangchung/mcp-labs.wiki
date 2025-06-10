@@ -18,15 +18,16 @@
 
 ## Python samples
 
+- https://github.com/trung-tlt/weather-agent-ai <= might make the simple sample like this, and Chainlit
 - https://github.com/junfanz1/MCP-MultiServer-Interoperable-Agent2Agent-LangGraph-AI-System <= good one includes many scenarios
 - https://github.com/Tsadoq/a2a-mcp-tutorial
 - https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart
+- https://github.dev/huudatscience/Agent-to-agent-ai-trading-vietnam <= base agent <=> (market, portfolio, risk agents): streamlit, gemini
 
 
-## Reference projects
+## Other projects & samples
 
 - https://github.com/RubensZimbres/A2A_ADK_MCP => flow: Client Request → A2A Server → Judge Agent → SQL Agent → Mask Agent → Client Response
-- https://github.com/tuannvm/jira-a2a => cool one, at least the idea!!!
-- https://github.com/trung-tlt/weather-agent-ai
+- https://github.com/tuannvm/jira-a2a => Golang, trpc-a2a-go <= (Jira agent, Jira Retrieval agent, information gathering agent). Cool one, at least the idea!!!
 - https://github.com/aircodelabs/grasp <= automation flow with Playwright, looks magic!!!
 - https://github.com/saigontechnology/AgentCrew <= from SaigonTech
