@@ -1,3 +1,9 @@
+## mcp-remote
+
+Almost all MCP client desktops (such as Claude Desktop) do not support SSE; therefore, `mcp-remote` acts like a reverse proxy should be a solution.
+
+https://www.npmjs.com/package/mcp-remote
+
 ## mcpo
 
 Link: https://github.com/open-webui/mcpo
