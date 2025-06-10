@@ -16,6 +16,13 @@
   - https://github.com/neuroglia-io/a2a-net
 - 
 
+## Python samples
+
+- https://github.com/junfanz1/MCP-MultiServer-Interoperable-Agent2Agent-LangGraph-AI-System <= good one includes many scenarios
+- https://github.com/Tsadoq/a2a-mcp-tutorial
+- https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart
+
+
 ## Reference projects
 
 - https://github.com/RubensZimbres/A2A_ADK_MCP => flow: Client Request → A2A Server → Judge Agent → SQL Agent → Mask Agent → Client Response
