@@ -28,7 +28,8 @@ Ref: https://arxiv.org/pdf/2501.12326
 
 ## Embedding, Semantic Searching, Functions, etc., building blocks
 
-https://github.com/massimobonanni/AIExtensionsDemo
+- Huge stuff about Vector Embedding: https://github.com/pamelafox/vector-embeddings-demos
+- https://github.com/massimobonanni/AIExtensionsDemo
 
 ## Data engineering
 
