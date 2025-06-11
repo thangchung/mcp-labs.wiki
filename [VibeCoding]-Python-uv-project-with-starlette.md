@@ -21,8 +21,12 @@ uv run chainlit run chainlit_app.py
 adk web
 ```
 
-TODO:
+TODO 1:
 - Add mcp-servers (https://pypi.org/project/mcp/)
 - Make it work with `starlette` (https://github.com/dapr/dapr-agents/blob/main/quickstarts/07-agent-mcp-client-sse/server.py)
 - Call of it from Agent (https://github.com/dapr/dapr-agents/blob/main/quickstarts/07-agent-mcp-client-sse/server.py)
+- 
+
+TODO 2:
+- what about run devcontainer in Linux and run docker model in that VM like https://k33g.hashnode.dev/docker-model-runner-is-available-on-linux
 - 
