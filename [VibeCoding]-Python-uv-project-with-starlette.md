@@ -12,3 +12,9 @@ GOOGLE_API_KEY=<get from Google AI Studio>
 GOOGLE_GENAI_USE_VERTEXAI=FALSE
 MODEL_GEMINI_PRO=gemini-2.0-flash
 ```
+
+TODO:
+- Add mcp-servers (https://pypi.org/project/mcp/)
+- Make it work with `starlette` (https://github.com/dapr/dapr-agents/blob/main/quickstarts/07-agent-mcp-client-sse/server.py)
+- Call of it from Agent (https://github.com/dapr/dapr-agents/blob/main/quickstarts/07-agent-mcp-client-sse/server.py)
+- 
