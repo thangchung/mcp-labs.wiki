@@ -13,6 +13,14 @@ GOOGLE_GENAI_USE_VERTEXAI=FALSE
 MODEL_GEMINI_PRO=gemini-2.0-flash
 ```
 
+```sh
+uv sync
+uv venv # activate env then
+uv pip install -r requirements.txt
+uv run chainlit run chainlit_app.py
+adk web
+```
+
 TODO:
 - Add mcp-servers (https://pypi.org/project/mcp/)
 - Make it work with `starlette` (https://github.com/dapr/dapr-agents/blob/main/quickstarts/07-agent-mcp-client-sse/server.py)
