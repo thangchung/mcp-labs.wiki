@@ -83,6 +83,21 @@ mindmap
 
 ```
 
+From video [Session] Intro to OAuth for MCP Servers with Aaron Parecki, Okta: https://youtu.be/mYKMwZcGynw?si=rGKQo8Jub_AoTARH 
+
+![image](https://github.com/user-attachments/assets/882dd749-5bef-4b71-b1af-2b9618018568)
+
+![image](https://github.com/user-attachments/assets/ac9fe8a5-1fa7-4c0c-a9e5-907557eb29f2)
+
+RFC-9728: Protected Resource Metadata (enable people to build MCP servers that can be used by MCP clients that have never before seen that client)
+
+RFC-7591: Dynamic Client Registration (Puts client name and logo in an approve page)
+
+Enteprise - Single Sign-On:
+
+![image](https://github.com/user-attachments/assets/f3a3a819-64c3-44ec-b44d-8ac8c09f61cd)
+
+
 ## MCP and its ecosystem
 
 - https://a16z.com/a-deep-dive-into-mcp-and-the-future-of-ai-tooling/
