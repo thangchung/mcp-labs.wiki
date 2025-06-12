@@ -28,5 +28,9 @@ TODO 1:
 - 
 
 TODO 2:
-- what about run devcontainer in Linux and run docker model in that VM like https://k33g.hashnode.dev/docker-model-runner-is-available-on-linux
+- What about running a devcontainer in Linux and running Docker model in that VM, like https://k33g.hashnode.dev/docker-model-runner-is-available-on-linux
+- 
+
+TODO 3:
+- From MCP Server call to A2A for resolving AgentCard: https://github.com/kaaquist/a2a-mcp-fun/blob/master/weather-agent/src/weather_agent/a2a_agent_mcp_tool.py#L26
 - 
