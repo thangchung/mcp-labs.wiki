@@ -24,7 +24,7 @@ adk web
 TODO 1:
 - Add mcp-servers (https://pypi.org/project/mcp/)
 - Make it work with `starlette` (https://github.com/dapr/dapr-agents/blob/main/quickstarts/07-agent-mcp-client-sse/server.py)
-- Call of it from Agent (https://github.com/dapr/dapr-agents/blob/main/quickstarts/07-agent-mcp-client-sse/server.py)
+- Call of it from Agent (https://github.com/Tsadoq/a2a-mcp-tutorial/blob/main/adk_agents_testing/mcp_tools/mcp_tool_search.py#L30)
 - 
 
 TODO 2:
