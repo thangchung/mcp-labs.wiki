@@ -1,5 +1,5 @@
 
-From video [Keynote] MCP201: The Protocol in Depth with David Soria Parra at Anthropic: https://youtu.be/C_nqAWHsldo?si=QiByVsiH_rbcxZTd
+## From video [Keynote] MCP201: The Protocol in Depth with David Soria Parra at Anthropic: https://youtu.be/C_nqAWHsldo?si=QiByVsiH_rbcxZTd
 
 ![image](https://github.com/user-attachments/assets/ccc6bb2b-17d2-49f2-a05b-9164868f2c04)
 
@@ -83,7 +83,7 @@ mindmap
 
 ```
 
-From video [Session] Intro to OAuth for MCP Servers with Aaron Parecki, Okta: https://youtu.be/mYKMwZcGynw?si=rGKQo8Jub_AoTARH 
+## From video [Session] Intro to OAuth for MCP Servers with Aaron Parecki, Okta: https://youtu.be/mYKMwZcGynw?si=rGKQo8Jub_AoTARH 
 
 ![image](https://github.com/user-attachments/assets/882dd749-5bef-4b71-b1af-2b9618018568)
 
