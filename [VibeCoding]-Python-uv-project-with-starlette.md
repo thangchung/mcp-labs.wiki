@@ -22,20 +22,19 @@ adk web
 ```
 
 TODO 1:
-- Add mcp-servers (https://pypi.org/project/mcp/)
+- [x] Add mcp-servers (https://pypi.org/project/mcp/)
+- [x] Make it work with `starlette` (https://github.com/dapr/dapr-agents/blob/main/quickstarts/07-agent-mcp-client-sse/server.py)
+- [x] Call of it from Agent (https://github.com/Tsadoq/a2a-mcp-tutorial/blob/main/adk_agents_testing/mcp_tools/mcp_tool_search.py#L30)
 
 ```sh
-uv run .\mcp_server\calculator_server.py --server_type sse --port 8000 
+uv run .\mcp_server\calculator_server.py --server_type sse --port 8080
+uv run chainlit run .\main.py
 ```
 
-- Make it work with `starlette` (https://github.com/dapr/dapr-agents/blob/main/quickstarts/07-agent-mcp-client-sse/server.py)
-- Call of it from Agent (https://github.com/Tsadoq/a2a-mcp-tutorial/blob/main/adk_agents_testing/mcp_tools/mcp_tool_search.py#L30)
-- 
-
 TODO 2:
-- What about running a devcontainer in Linux and running Docker model in that VM, like https://k33g.hashnode.dev/docker-model-runner-is-available-on-linux
+- [ ] What about running a devcontainer in Linux and running Docker model in that VM, like https://k33g.hashnode.dev/docker-model-runner-is-available-on-linux
 - 
 
 TODO 3:
-- From MCP Server call to A2A for resolving AgentCard: https://github.com/kaaquist/a2a-mcp-fun/blob/master/weather-agent/src/weather_agent/a2a_agent_mcp_tool.py#L26
+- [ ] From MCP Server call to A2A for resolving AgentCard: https://github.com/kaaquist/a2a-mcp-fun/blob/master/weather-agent/src/weather_agent/a2a_agent_mcp_tool.py#L26
 - 
