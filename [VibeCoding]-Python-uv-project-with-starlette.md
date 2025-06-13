@@ -32,6 +32,16 @@ uv run chainlit run .\main.py
 uv run adk web
 ```
 
+![High Level Architecture - A2A_MCP - archive 1](https://github.com/user-attachments/assets/1628667e-c0e3-4d13-b0f6-7d88bea264c0)
+
+![High Level Architecture - A2A_MCP](https://github.com/user-attachments/assets/4709f025-1b0c-4f56-9ebf-75e7ba96318e)
+
+![image](https://github.com/user-attachments/assets/78171760-9088-4fd5-98bc-d1f4123e4cfd)
+
+![image](https://github.com/user-attachments/assets/04a0f838-7a0e-4330-b90b-936725930713)
+
+![image](https://github.com/user-attachments/assets/fb0312dc-8a60-4bed-b766-1d5497acbd59)
+
 TODO 2:
 - [ ] What about running a devcontainer in Linux and running Docker model in that VM, like https://k33g.hashnode.dev/docker-model-runner-is-available-on-linux
 - 
