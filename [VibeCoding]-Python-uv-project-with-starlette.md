@@ -29,6 +29,7 @@ TODO 1:
 ```sh
 uv run .\mcp_server\calculator_server.py --server_type sse --port 8080
 uv run chainlit run .\main.py
+uv run adk web
 ```
 
 TODO 2:
