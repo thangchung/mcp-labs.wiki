@@ -44,6 +44,7 @@ uv run adk web
 
 TODO 2:
 - [ ] What about running a devcontainer in Linux and running Docker model in that VM, like https://k33g.hashnode.dev/docker-model-runner-is-available-on-linux
+- [ ] litellm with Ollama: https://github.com/google/adk-python/issues/49
 - 
 
 TODO 3:
