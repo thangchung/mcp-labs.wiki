@@ -49,12 +49,6 @@ flowchart TD
     R1 --> A1
     A1 --> A4
     A4 --> M2
-
-    %% Styling
-    style AgentA_Service fill:#fce4ec,stroke:#333,stroke-width:1.5px
-    style AgentB_Service fill:#e8f5e9,stroke:#333,stroke-width:1.5px
-    style MCP_Service fill:#e0f7fa,stroke:#333,stroke-width:1.5px
-    style A2A_Router fill:#ede7f6,stroke:#333,stroke-width:1.5px
 ```
 
 - https://camunda.com/blog/2025/05/mcp-acp-a2a-growing-world-inter-agent-communication/
