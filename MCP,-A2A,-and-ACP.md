@@ -55,3 +55,7 @@ flowchart TD
 - https://akka.io/blog/mcp-a2a-acp-what-does-it-all-mean
 - https://arxiv.org/html/2505.02279v1
 
+## Tools & frameworks
+
+- https://framework.beeai.dev/integrations/beeai-platform
+- 
