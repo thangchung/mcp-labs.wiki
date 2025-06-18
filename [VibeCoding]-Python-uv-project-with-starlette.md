@@ -50,3 +50,8 @@ TODO 2:
 TODO 3:
 - [ ] From MCP Server call to A2A for resolving AgentCard: https://github.com/kaaquist/a2a-mcp-fun/blob/master/weather-agent/src/weather_agent/a2a_agent_mcp_tool.py#L26
 - 
+
+TODO 4: Discord <-> kagent (A2A)
+- The article at https://kagent.dev/docs/examples/slack-a2a, shows us how  to use `a Slack bot` and `kagent`
+- [ ] Learn this template https://github.com/kagent-dev/a2a-slack-template, and convert it to `a Discord bot` (https://discordpy.readthedocs.io/en/stable/discord.html and https://discord.com/developers/docs/resources/application)
+- 
