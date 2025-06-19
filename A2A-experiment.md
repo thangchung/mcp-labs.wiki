@@ -24,6 +24,7 @@
 - https://github.com/Tsadoq/a2a-mcp-tutorial
 - https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart
 - https://github.dev/huudatscience/Agent-to-agent-ai-trading-vietnam <= base agent <=> (market, portfolio, risk agents): streamlit, gemini
+- https://github.com/openai/openai-cs-agents-demo => OpenAI Sdk
 
 
 ## Other projects & samples
