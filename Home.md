@@ -20,6 +20,7 @@
   - https://github.com/langchain-ai/open_deep_research
 - https://www.diagrid.io/blog/building-effective-dapr-agents
 - https://devblogs.microsoft.com/semantic-kernel/semantic-kernel-multi-agent-orchestration/
+- How and when to build multi-agent systems (LangGraph): https://blog.langchain.com/how-and-when-to-build-multi-agent-systems/
 - 
 
 ![image](https://github.com/user-attachments/assets/571db716-e18e-40de-ac1d-c870a6a41571)
