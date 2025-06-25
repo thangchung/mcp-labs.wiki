@@ -52,6 +52,7 @@ TODO 3:
 - 
 
 TODO 4: Discord <-> kagent (A2A)
+- Here it is: https://kagent.dev/docs/examples/discord-a2a
 - The article at https://kagent.dev/docs/examples/slack-a2a, shows us how  to use `a Slack bot` and `kagent`
 - [ ] Learn this template https://github.com/kagent-dev/a2a-slack-template, and convert it to `a Discord bot` (https://discordpy.readthedocs.io/en/stable/discord.html and https://discord.com/developers/docs/resources/application)
 - 
