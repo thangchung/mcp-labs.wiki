@@ -19,6 +19,7 @@
 - Open Deep Research: https://langchain-ai.github.io/langgraph/tutorials/workflows/
   - https://github.com/langchain-ai/open_deep_research
 - https://www.diagrid.io/blog/building-effective-dapr-agents
+- https://langchain-ai.github.io/langgraphjs/concepts/multi_agent/
 - https://devblogs.microsoft.com/semantic-kernel/semantic-kernel-multi-agent-orchestration/
    - https://github.com/Azure-Samples/eShopLite/tree/main/scenarios/07-AgentsConcurrent
 - How and when to build multi-agent systems (LangGraph): https://blog.langchain.com/how-and-when-to-build-multi-agent-systems/
