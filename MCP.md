@@ -1,3 +1,15 @@
+# Introduction
+
+## MCP Authorisation
+
+https://modelcontextprotocol.io/specification/2025-06-18/basic/authorization#authorization-server-discovery
+- Protected Resource Metadata (RFC 9728): Servers publish metadata describing trusted authorisation servers.
+- Authorisation Server Metadata (RFC 8414): Clients discover how to interact with authorisation servers.
+- Dynamic Client Registration (RFC 7591): Clients can automatically register with new authorisation servers, avoiding manual setup.
+- Resource Indicators (RFC 8707): Clients bind tokens explicitly to the intended MCP server.
+- PKCE and Redirect Security: Clients must protect authorisation codes and secure redirects, per OAuth 2.1 best practices.
+- Strict Token Audience Binding: Servers must validate that tokens are issued specifically for them, blocking misuse or passthrough to upstream APIs.
+
 
 ## From video [Keynote] MCP201: The Protocol in Depth with David Soria Parra at Anthropic: https://youtu.be/C_nqAWHsldo?si=QiByVsiH_rbcxZTd
 
