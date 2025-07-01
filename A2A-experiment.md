@@ -2,6 +2,8 @@
 
 - https://github.com/ai-boost/awesome-a2a
 - **Microsoft OpenAI workshop** (Azure AI Agent Service, Semantic Kernel, and AutoGen / MCP, A2A): https://github.com/microsoft/OpenAIWorkshop/blob/main/SCENARIO.md
+   - All kind of RAG: https://github.com/FareedKhan-dev/all-rag-techniques
+   - 
 
 - SAP GenAI Hub:
   - https://community.sap.com/t5/technology-blog-posts-by-sap/building-an-agentic-ai-system-with-sap-generative-ai-hub/ba-p/14078187
