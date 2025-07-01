@@ -1,5 +1,8 @@
 # Home
 
+- [AI: great expectations](https://people.csail.mit.edu/brooks/idocs/AI_hype_1988.pdf)
+- [Gartner Predicts Over 40% of Agentic AI Projects Will Be Canceled by End of 2027](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027)
+
 ## Vibe Coding vs. Agentic Coding
 - https://arxiv.org/pdf/2505.19443#:~:text=In%20contrast%20to%20vibe%20coding's,of%20independently%20steering%20the%20aircraft.
 
