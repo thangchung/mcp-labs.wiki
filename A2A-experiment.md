@@ -21,6 +21,9 @@
 
 ## C#/.NET samples
 
+- Official from .NET
+  - https://github.com/a2aproject/a2a-dotnet
+  - https://deepwiki.com/a2aproject/a2a-dotnet/1.1-getting-started
 - A2A protocol implementation, check to see which one is best?
   - https://github.com/azixaka/a2adotnet
   - https://github.com/neuroglia-io/a2a-net
