@@ -3,6 +3,11 @@
 ## Articles
 
 - https://blog.langchain.com/context-engineering-for-agents
+- https://www.llamaindex.ai/blog/context-engineering-what-it-is-and-techniques-to-coónider
+- https://www.letta.com/blog/guide-to-context-engineering
+- https://ai.intellectronica.net/context-engineering
+- https://boristane.com/blog/context-engineering/
+
 - https://blog.langchain.com/how-to-think-about-agent-frameworks/
 - https://hamel.dev/blog/posts/evals
 - https://github.com/langchain-ai/rag-from-scratch
