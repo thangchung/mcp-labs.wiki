@@ -44,3 +44,7 @@ Ref: https://arxiv.org/pdf/2501.12326
 - https://github.com/patchy631/ai-engineering-hub
 - 
 
+## Agentic Engineering
+
+- https://zed.dev/agentic-engineering
+- 
