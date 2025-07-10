@@ -48,6 +48,7 @@ Ref: https://arxiv.org/pdf/2501.12326
 
 - https://zed.dev/agentic-engineering
    - https://zed.dev/blog/dialing-back-my-llm-usage-with-alberto-fortin
+     ![image](https://github.com/user-attachments/assets/8f285807-eebe-42b0-b81e-4ee496ee824a)
      - https://albertofortin.com/writing/coding-with-ai
      - https://kings-kick-n9g.craft.me/alberto-fortin-zed
 - 
