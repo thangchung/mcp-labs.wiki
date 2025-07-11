@@ -1,5 +1,15 @@
 # Introduction
 
+## MCP - Get started
+
+- https://github.com/microsoft/mcp-for-beginners
+   - https://deepwiki.com/microsoft/mcp-for-beginners
+### Simple demo source codes:
+
+- https://github.com/jamesmontemagno/LunchRouletteMCP
+   - https://github.com/jamesmontemagno/letslearnmcp-csharp
+- https://github.com/Azure-Samples/eShopLite/tree/main/scenarios/06-mcp => this repo also have RAG, Agent or more with .NET
+
 ## MCP Authorisation
 
 https://modelcontextprotocol.io/specification/2025-06-18/basic/authorization#authorization-server-discovery
