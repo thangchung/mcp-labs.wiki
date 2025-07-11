@@ -35,6 +35,7 @@
 
 - https://github.com/trung-tlt/weather-agent-ai (***)
    - <= might make the simple sample like this, and Chainlit at https://github.com/dapr/dapr-agents/blob/main/quickstarts/08-data-agent-mcp-chainlit/app.py
+- https://github.com/hawaiian-pizza-corp/we-are-legion => `adk-sdk` combined many agents by https://github.com/k33g
 - https://github.com/junfanz1/MCP-MultiServer-Interoperable-Agent2Agent-LangGraph-AI-System <= good one includes many scenarios
 - https://github.com/Tsadoq/a2a-mcp-tutorial
 - https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart
