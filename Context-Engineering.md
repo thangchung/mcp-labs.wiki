@@ -17,3 +17,8 @@
 - https://www.dbreunig.com/2025/06/22/how-contexts-fail-and-how-to-fix-them.html
 - 
 - https://benanderson.work/blog/agentic-search-for-dummies
+
+## Projects, OSS, Libraries
+
+- https://github.com/coleam00/context-engineering-intro
+- 
