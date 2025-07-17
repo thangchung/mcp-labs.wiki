@@ -2,6 +2,7 @@
 
 ## Articles
 
+- https://github.com/davidkimai/Context-Engineering
 - https://blog.langchain.com/context-engineering-for-agents
 - https://www.llamaindex.ai/blog/context-engineering-what-it-is-and-techniques-to-coónider
 - https://www.letta.com/blog/guide-to-context-engineering
