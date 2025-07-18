@@ -21,6 +21,34 @@
 - https://github.com/ksankaran/a2a-langgraph-mcp/tree/main
 - 
 
+## Demo
+
+Show all latest Gemini models: https://ai.google.dev/gemini-api/docs/models#gemini-2.5-flash
+
+### Troubleshooting with Podman
+
+- https://github.com/containers/podman/issues/14933#issuecomment-2314889696
+
+```sh
+podman machine ssh
+sudo yum install socat
+ip route # get the $ip here
+socat TCP-LISTEN:8000,fork TCP:$ip:8000 # port is the port of the app you want to access from `host.containers.internal`
+
+# for example, let's say the app runs at `5000`
+socat TCP-LISTEN:5000,fork TCP:$ip:5000
+
+http://host.containers.internal:5000 # now we can access this URL on 5000
+```
+
+### Run A2A inspector
+
+```sh
+git clone git@github.com:a2aproject/a2a-inspector.git && cd a2a-inspector
+podman build -f demo/ui/Containerfile . -t a2a-ui
+podman run -p 12000:12000 --network host localhost/a2a-ui:latest
+```
+
 ## C#/.NET samples
 
 - Official from .NET
