@@ -8,6 +8,8 @@
 - https://www.letta.com/blog/guide-to-context-engineering
 - https://ai.intellectronica.net/context-engineering
 - https://boristane.com/blog/context-engineering/
+- https://rlancemartin.github.io/2025/06/23/context_engineering
+
 
 - https://blog.langchain.com/how-to-think-about-agent-frameworks/
 - https://hamel.dev/blog/posts/evals
