@@ -17,6 +17,7 @@
 
 ## Agents
 - https://www.anthropic.com/research/building-effective-agents
+- https://google.github.io/adk-docs/agents/
 - https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf
 - https://spring.io/blog/2025/01/21/spring-ai-agentic-patterns
 - https://blog.cgillum.tech/building-serverless-ai-agents-using-durable-functions-on-azure-e1272882082c
