@@ -5,6 +5,7 @@
    - All kinds of RAG: https://github.com/FareedKhan-dev/all-rag-techniques
    - 
 - https://github.com/NirDiamant/agents-towards-production/blob/main/tutorials/a2a/a2a_tutorial.ipynb
+- https://quarkus.io/blog/quarkus-and-a2a-java-sdk/ => some explains and diagram
 - 
 
 - SAP GenAI Hub:
