@@ -22,6 +22,11 @@
 - https://github.com/ksankaran/a2a-langgraph-mcp/tree/main
 - 
 
+## MCP acts as A2A
+
+- https://devblogs.microsoft.com/blog/can-you-build-agent2agent-communication-on-mcp-yes
+- https://github.com/victordibia/ai-agents-for-beginners/blob/main/11-mcp/code_samples/mcp-agents/
+
 ## Demo
 
 Show all latest Gemini models: https://ai.google.dev/gemini-api/docs/models#gemini-2.5-flash
